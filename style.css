@@ -1,0 +1,303 @@
+/* ===== GOOGLE FONTS IMPORT ===== */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap");
+
+/* ===== BODY STYLES ===== */
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 18px;
+  line-height: 1.7;
+  color: #2d3748;
+  background: linear-gradient(135deg, #677448 0%, #4a5234 100%);
+  margin: 0;
+  padding: 40px 20px;
+}
+
+/* ===== CONTAINER & SECTIONS ===== */
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  background: white;
+  padding: 60px 50px;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section {
+  margin-bottom: 40px;
+}
+
+/* ===== HEADERS ===== */
+h1, h2, h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  margin-bottom: 12px;
+}
+
+h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-top: 0;
+  margin-bottom: 8px;
+  color: #1a202c;
+}
+
+h2 {
+  font-size: 1.4rem;
+  font-weight: 500;
+  line-height: 1.4;
+  margin-bottom: 32px;
+  color: #4a5568;
+}
+
+h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.3;
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #1a202c;
+  border-bottom: 3px solid #677448;
+  padding-bottom: 10px;
+  display: inline-block;
+}
+
+/* ===== PARAGRAPHS ===== */
+p {
+  margin-bottom: 20px;
+  color: #4a5568;
+}
+
+/* ===== IMAGE STYLING - CIRCULAR WITH BORDER ===== */
+img {
+  border-radius: 50%;
+  border: 5px solid #677448;
+  box-shadow: 0 10px 30px rgba(103, 116, 72, 0.3);
+  display: block;
+  margin: 0 auto 30px auto;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+}
+
+img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 15px 40px rgba(103, 116, 72, 0.5);
+}
+
+/* ===== LINKS (GENERAL) ===== */
+a {
+  color: #677448;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  border-bottom: 2px solid transparent;
+}
+
+a:hover {
+  color: #4a5234;
+  border-bottom: 2px solid #677448;
+}
+
+/* ===== LISTS ===== */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  margin-bottom: 12px;
+  padding: 12px 16px;
+  background: #f7fafc;
+  border-radius: 8px;
+  border-left: 4px solid #677448;
+  transition: all 0.3s ease;
+}
+
+li:hover {
+  background: #edf2f7;
+  transform: translateX(8px);
+  border-left-width: 6px;
+  box-shadow: 0 4px 12px rgba(103, 116, 72, 0.2);
+}
+
+li i {
+  margin-right: 10px;
+  color: #677448;
+  font-size: 1.2rem;
+  width: 24px;
+  text-align: center;
+}
+
+li a {
+  border-bottom: none;
+}
+
+li a:hover {
+  color: #4a5234;
+  border-bottom: none;
+}
+
+/* ===== EMAIL CTA BUTTON (LET'S CONNECT) ===== */
+.cta-section {
+  text-align: center;
+  padding: 30px 20px;
+  background: linear-gradient(135deg, #f7fafc 0%, #edf2f7 100%);
+  border-radius: 12px;
+}
+
+.btn-email {
+  display: inline-block;
+  background: linear-gradient(135deg, #677448 0%, #4a5234 100%);
+  color: white;
+  padding: 16px 40px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  border: none;
+  box-shadow: 0 4px 12px rgba(103, 116, 72, 0.4);
+  transition: all 0.3s ease;
+}
+
+.btn-email:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(103, 116, 72, 0.5);
+  background: linear-gradient(135deg, #4a5234 0%, #353d26 100%);
+  border-bottom: none;
+  color: white;
+}
+
+.btn-email i {
+  margin-right: 8px;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+/* Tablet and smaller laptops (max-width: 960px) */
+@media (max-width: 960px) {
+  .container {
+    max-width: 700px;
+    padding: 50px 40px;
+  }
+}
+
+/* Tablet portrait (max-width: 768px) */
+@media (max-width: 768px) {
+  body {
+    padding: 20px 10px;
+    font-size: 17px;
+  }
+
+  .container {
+    max-width: 100%;
+    padding: 40px 30px;
+    border-radius: 15px;
+  }
+
+  h1 {
+    font-size: 2.2rem;
+  }
+
+  h2 {
+    font-size: 1.2rem;
+  }
+
+  h3 {
+    font-size: 1.3rem;
+  }
+
+  img {
+    width: 180px;
+    height: 180px;
+  }
+
+  .btn-email {
+    padding: 14px 32px;
+    font-size: 1rem;
+  }
+}
+
+/* Mobile landscape (max-width: 540px) */
+@media (max-width: 540px) {
+  body {
+    padding: 15px 8px;
+    font-size: 16px;
+  }
+
+  .container {
+    padding: 30px 20px;
+    border-radius: 12px;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  h2 {
+    font-size: 1.1rem;
+    margin-bottom: 24px;
+  }
+
+  h3 {
+    font-size: 1.2rem;
+  }
+
+  img {
+    width: 150px;
+    height: 150px;
+  }
+
+  .hero {
+    margin-bottom: 30px;
+  }
+
+  .section {
+    margin-bottom: 30px;
+  }
+
+  .btn-email {
+    padding: 12px 24px;
+    font-size: 0.95rem;
+    width: 100%;
+    max-width: 280px;
+  }
+
+  li {
+    padding: 10px 12px;
+  }
+}
+
+/* Mobile portrait (max-width: 400px) */
+@media (max-width: 400px) {
+  body {
+    font-size: 15px;
+  }
+
+  .container {
+    padding: 25px 15px;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  h2 {
+    font-size: 1rem;
+  }
+
+  h3 {
+    font-size: 1.1rem;
+  }
+
+  img {
+    width: 130px;
+    height: 130px;
+    border-width: 4px;
+  }
+}
